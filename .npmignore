@@ -1,0 +1,38 @@
+# Source files
+src/
+tests/
+examples/
+
+# Configuration files
+tsconfig.json
+tsup.config.ts
+jest.config.js
+.eslintrc.js
+.prettierrc
+
+# CI/CD
+.github/
+
+# Development files
+*.test.ts
+*.spec.ts
+coverage/
+.nyc_output/
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Git
+.git/
+.gitignore
+
+# Misc
+*.log
+.DS_Store
+SETUP.md
+FOLDER_STRUCTURE.md
